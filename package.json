@@ -9,13 +9,13 @@
 		"WordPress",
 		"theme"
 	],
-	"homepage": "https://github.com/madila/mosayco#readme",
+	"homepage": "https://github.com/WordPress/mosayco#readme",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/madila/mosayco.git"
+		"url": "git+https://github.com/WordPress/mosayco.git"
 	},
 	"bugs": {
-		"url": "https://github.com/madila/mosayco/issues"
+		"url": "https://github.com/WordPress/mosayco/issues"
 	},
 	"engines": {
 		"node": ">=20.10.0",

@@ -6,12 +6,12 @@
 		"WordPress",
 		"Themes"
 	],
-	"homepage": "https://github.com/madila/mosayco",
+	"homepage": "https://github.com/WordPress/mosayco",
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
 			"name": "Contributors",
-			"homepage": "https://github.com/madila/mosayco/contributors.md"
+			"homepage": "https://github.com/WordPress/mosayco/contributors.md"
 		}
 	],
 	"config": {
@@ -26,8 +26,5 @@
 	"scripts": {
 		"format": "phpcbf --standard=phpcs.xml.dist --report-summary --report-source",
 		"lint": "phpcs --standard=phpcs.xml.dist"
-	},
-	"require": {
-		"enshrined/svg-sanitize": "^0.20.0"
 	}
 }

@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"slug": "flip-card",
+	"title": "Flip Card",
+	"blockTypes": [
+		"core/cover",
+		"core/group",
+		"core/columns",
+		"core/column"
+	],
+	"styles": {
+		"blocks": {
+			"core/post-author-name": {
+				"color": {
+					"text": "currentColor"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			}
+		},
+		"elements": {
+			"button": {
+				"color": {
+					"background": "var:preset|color|base",
+					"text": "var:preset|color|contrast"
+				},
+				":hover": {
+					"color": {
+						"background": "color-mix(in srgb, var(--wp--preset--color--base) 80%, transparent)",
+						"text": "var:preset|color|contrast"
+					}
+				}
+			}
+		}
+	}
+}

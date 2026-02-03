@@ -32,48 +32,241 @@
 				},
 				{
 					"color": "#5F5F5F",
-					"name": "Primary",
-					"slug": "primary"
+					"name": "Accent 4",
+					"slug": "accent-4"
 				},
 				{
 					"color": "#D7D3CC",
-					"name": "Secondary",
-					"slug": "secondary"
+					"name": "Accent 5",
+					"slug": "accent-5"
 				},
 				{
 					"color": "#19191933",
-					"name": "Opacity 20%",
-					"slug": "opacity-20"
+					"name": "Accent 6",
+					"slug": "accent-6"
+				}
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Literata",
+					"slug": "literata",
+					"fontFamily": "Literata, serif",
+					"fontFace": [
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-ExtraLight.woff2"
+							],
+							"fontWeight": "200",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-ExtraLightItalic.woff2"
+							],
+							"fontWeight": "200",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-Light.woff2"
+							],
+							"fontWeight": "300",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-LightItalic.woff2"
+							],
+							"fontWeight": "300",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-Regular.woff2"
+							],
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-RegularItalic.woff2"
+							],
+							"fontWeight": "400",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-Medium.woff2"
+							],
+							"fontWeight": "500",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-MediumItalic.woff2"
+							],
+							"fontWeight": "500",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-SemiBold.woff2"
+							],
+							"fontWeight": "600",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-SemiBoldItalic.woff2"
+							],
+							"fontWeight": "600",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-Bold.woff2"
+							],
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-BoldItalic.woff2"
+							],
+							"fontWeight": "700",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-ExtraBold.woff2"
+							],
+							"fontWeight": "800",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-ExtraBoldItalic.woff2"
+							],
+							"fontWeight": "800",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-Black.woff2"
+							],
+							"fontWeight": "900",
+							"fontStyle": "normal",
+							"fontFamily": "Literata"
+						},
+						{
+							"src": [
+								"file:./assets/fonts/literata/Literata72pt-BlackItalic.woff2"
+							],
+							"fontWeight": "900",
+							"fontStyle": "italic",
+							"fontFamily": "Literata"
+						}
+					]
+				},
+				{
+					"name": "Ysabeau Office",
+					"slug": "ysabeau-office",
+					"fontFamily": "\"Ysabeau Office\", sans-serif",
+					"fontFace": [
+						{
+							"src": [
+								"file:./assets/fonts/ysabeau-office/YsabeauOffice-VariableFont_wght.woff2"
+							],
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontFamily": "\"Ysabeau Office\""
+						},
+						{
+							"src": [
+								"file:./assets/fonts/ysabeau-office/YsabeauOffice-Italic-VariableFont_wght.woff2"
+							],
+							"fontWeight": "100 900",
+							"fontStyle": "italic",
+							"fontFamily": "\"Ysabeau Office\""
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "Small",
+					"size": "0.875rem",
+					"slug": "small"
+				},
+				{
+					"fluid": {
+						"max": "1.125rem",
+						"min": "1rem"
+					},
+					"name": "Medium",
+					"size": "1rem",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"max": "1.375rem",
+						"min": "1.125rem"
+					},
+					"name": "Large",
+					"size": "1.38rem",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"max": "2rem",
+						"min": "1.75rem"
+					},
+					"name": "Extra Large",
+					"size": "1.75rem",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"max": "2.6rem",
+						"min": "1.4rem"
+					},
+					"name": "Extra Extra Large",
+					"size": "2.6rem",
+					"slug": "xx-large"
 				}
 			]
 		}
 	},
 	"styles": {
 		"color": {
-			"text": "var:preset|color|primary"
+			"text": "var:preset|color|accent-4"
 		},
 		"typography": {
 			"fontFamily": "var:preset|font-family|ysabeau-office",
-			"fontSize": "1.5rem",
-			"fontStyle": "normal",
-			"fontWeight": "400",
-			"letterSpacing": "-0.24px",
-			"lineHeight": "1.5"
+			"letterSpacing": "-0.24px"
 		},
 		"blocks": {
-			"core/button": {
-				"variations": {
-					"outline": {
-						"border": {
-							"color": "currentColor"
-						}
-					}
-				}
-			},
 			"core/code": {
 				"color": {
 					"text": "var:preset|color|contrast",
-					"background": "var:preset|color|secondary"
+					"background": "var:preset|color|accent-5"
 				}
 			},
 			"core/navigation": {
@@ -91,48 +284,10 @@
 				}
 			},
 			"core/post-author-name": {
-				"typography": {
-					"fontSize": "var:preset|font-size|medium"
-				},
-				"color": {
-					"text": "var:preset|color|contrast"
-				},
 				"elements": {
 					"link": {
 						"color": {
 							"text": "var:preset|color|contrast"
-						},
-						"typography": {
-							"textDecoration": "underline"
-						},
-						":hover": {
-							"typography": {
-								"textDecoration": "none"
-							}
-						}
-					}
-				}
-			},
-			"core/post-terms": {
-				"typography": {
-					"fontWeight": "400",
-					"fontSize": "var:preset|font-size|medium"
-				},
-				"color": {
-					"text": "var:preset|color|contrast"
-				},
-				"elements": {
-					"link": {
-						"color": {
-							"text": "var:preset|color|contrast"
-						},
-						"typography": {
-							"textDecoration": "underline"
-						},
-						":hover": {
-							"typography": {
-								"textDecoration": "none"
-							}
 						}
 					}
 				}
@@ -155,8 +310,7 @@
 					"text": "var:preset|color|contrast"
 				},
 				"typography": {
-					"fontSize": "var:preset|font-size|x-large",
-					"letterSpacing": "-0.76px"
+					"fontSize": "var:preset|font-size|xx-large"
 				},
 				"elements": {
 					"cite": {
@@ -165,44 +319,34 @@
 							"letterSpacing": "-0.14px"
 						},
 						"color": {
-							"text": "var:preset|color|primary"
+							"text": "var:preset|color|accent-4"
 						}
 					}
 				}
 			},
 			"core/quote": {
-				"color": {
-					"text": "var:preset|color|contrast"
-				},
-				"typography": {
-					"fontSize": "1.5rem",
-					"fontWeight": "500",
-					"letterSpacing": "-0.18px"
-				},
 				"elements": {
 					"cite": {
 						"typography": {
 							"fontSize": "var:preset|font-size|medium",
-							"fontWeight": "300",
 							"letterSpacing": "-0.14px"
 						},
 						"color": {
-							"text": "var:preset|color|primary"
+							"text": "var:preset|color|accent-4"
 						}
 					}
 				}
 			},
-			"core/site-tagline": {
+			"core/query-title": {
 				"typography": {
-					"fontSize": "var:preset|font-size|large"
+					"fontWeight": "900"
 				}
 			},
 			"core/site-title": {
 				"typography": {
 					"fontFamily": "var:preset|font-family|ysabeau-office",
-					"fontSize": "var:preset|font-size|large",
-					"fontWeight": "700",
-					"textTransform": "uppercase"
+					"textTransform": "uppercase",
+					"letterSpacing": "1.6px"
 				}
 			}
 		},
@@ -210,7 +354,7 @@
 			"button": {
 				"typography": {
 					"fontFamily": "var:preset|font-family|literata",
-					"fontSize": "1.375rem",
+					"fontSize": "var:preset|font-size|medium",
 					"fontWeight": "900",
 					"letterSpacing": "-0.36px"
 				},
@@ -218,9 +362,14 @@
 					"text": "var:preset|color|contrast",
 					"background": "var:preset|color|accent-1"
 				},
-				"border":{
-					"color": "var:preset|color|accent-1",
+				"border": {
 					"radius": "0px"
+				},
+				":hover": {
+					"color": {
+						"background": "color-mix(in srgb, var(--wp--preset--color--accent-1) 85%, transparent)",
+						"text": "var:preset|color|contrast"
+					}
 				}
 			},
 			"heading": {
@@ -229,70 +378,55 @@
 				},
 				"typography": {
 					"fontFamily": "var:preset|font-family|literata",
-					"fontWeight": "900"
+					"fontWeight": "900",
+					"lineHeight": "1.2"
+				}
+			},
+			"h5": {
+				"typography": {
+					"letterSpacing": "0px"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "900",
+					"letterSpacing": "0px"
 				}
 			},
 			"link": {
 				"color": {
-					"text": "var:preset|color|contrast"
+					"text": "currentColor"
 				}
 			}
 		},
 		"variations": {
 			"post-terms-1": {
 				"typography": {
-					"fontSize": "16px"
+					"fontSize": "var:preset|font-size|medium"
 				},
 				"elements": {
 					"link": {
 						"color": {
-							"background": "var:preset|color|secondary"
+							"background": "var:preset|color|accent-5"
 						},
 						"border": {
 							"radius": "100px",
-							"color": "var:preset|color|secondary"
-						},
-						"typography": {
-							"textDecoration": "none"
-						},
-						":hover": {
-							"typography": {
-								"textDecoration": "underline"
-							}
+							"color": "var:preset|color|accent-5"
 						}
 					}
 				}
 			},
-			"section-1": {
+			"section-2": {
 				"elements": {
 					"button": {
 						"color": {
 							"background": "var:preset|color|accent-1",
 							"text": "var:preset|color|contrast"
 						},
-						"border": {
-							"color": "var:preset|color|accent-1"
-						}
-					}
-				}
-			},
-			"section-2": {
-				"color": {
-					"text": "var:preset|color|base"
-				},
-				"elements": {
-					"heading": {
-						"color": {
-							"text": "var:preset|color|base"
-						}
-					},
-					"button": {
-						"color": {
-							"background": "var:preset|color|accent-2",
-							"text": "var:preset|color|contrast"
-						},
-						"border": {
-							"color": "var:preset|color|accent-2"
+						":hover": {
+							"color": {
+								"background": "color-mix(in srgb, var(--wp--preset--color--accent-1) 85%, transparent)"
+							}
 						}
 					}
 				}
@@ -301,16 +435,47 @@
 				"elements": {
 					"button": {
 						"color": {
-							"background": "var:preset|color|accent-2",
-							"text": "var:preset|color|contrast"
+							"background": "var:preset|color|contrast",
+							"text": "var:preset|color|base"
 						},
-						"border": {
-							"color": "var:preset|color|accent-2"
+						":hover": {
+							"color": {
+								"background": "color-mix(in srgb, var(--wp--preset--color--contrast) 85%, transparent)"
+							}
 						}
 					}
 				}
 			},
 			"section-4": {
+				"color": {
+					"text": "var:preset|color|base"
+				},
+				"elements": {
+					"heading": {
+						"color": {
+							"text": "currentColor"
+						}
+					},
+					"button": {
+						"color": {
+							"background": "var:preset|color|accent-1",
+							"text": "var:preset|color|contrast"
+						},
+						":hover": {
+							"color": {
+								"background": "color-mix(in srgb, var(--wp--preset--color--accent-1) 85%, transparent)",
+								"text": "var:preset|color|contrast"
+						}
+					}
+					},
+					"link": {
+						"color": {
+							"text": "currentColor"
+						}
+					}
+				}
+			},
+			"section-5": {
 				"elements": {
 					"heading": {
 						"color": {
@@ -318,17 +483,19 @@
 						}
 					},
 					"button": {
-						"border": {
-							"color": "var:preset|color|base"
+						"color": {
+							"background": "var:preset|color|accent-1",
+							"text": "var:preset|color|contrast"
+						},
+						":hover": {
+								"color": {
+									"background": "color-mix(in srgb, var(--wp--preset--color--accent-1) 85%, transparent)"
+							}
 						}
-					}
-				}
-			},
-			"section-5": {
-				"elements": {
-					"button": {
-						"border": {
-							"color": "var:preset|color|contrast"
+					},
+					"link": {
+						"color": {
+							"text": "currentColor"
 						}
 					}
 				}

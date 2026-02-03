@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Landing page for Book
+ * Title: Landing page for book
  * Slug: mosayco/page-landing-book
  * Categories: mosayco_page, featured
  * Keywords: starter
@@ -15,13 +15,10 @@
  */
 
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull">
-	<!-- wp:pattern {"slug":"mosayco/hero-book"} /-->
-	<!-- wp:pattern {"slug":"mosayco/cta-book-links"} /-->
-	<!-- wp:pattern {"slug":"mosayco/banner-about-book"} /-->
-	<!-- wp:pattern {"slug":"mosayco/cta-book-locations"} /-->
-	<!-- wp:pattern {"slug":"mosayco/text-faqs"} /-->
-	<!-- wp:pattern {"slug":"mosayco/newsletter-sign-up"} /-->
-</div>
-<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"mosayco/hero-book"} /-->
+<!-- wp:pattern {"slug":"mosayco/cta-book-links"} /-->
+<!-- wp:pattern {"slug":"mosayco/banner-about-book"} /-->
+<!-- wp:pattern {"slug":"mosayco/cta-book-locations"} /-->
+<!-- wp:pattern {"slug":"mosayco/text-faqs"} /-->
+<!-- wp:pattern {"slug":"mosayco/cta-newsletter"} /-->

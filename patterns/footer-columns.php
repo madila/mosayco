@@ -8,7 +8,7 @@
  *
  * @package WordPress
  * @subpackage Mosayco
- * @since Twenty Twenty-Five 1.0
+ * @since Mosayco 1.0
  */
 
 ?>
@@ -20,7 +20,7 @@
 		<div class="wp-block-group alignfull">
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20","padding":{"top":"0","bottom":"0","left":"0","right":"0"}}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0">
-				<!-- wp:site-title {"level":2,"style":{"typography":{"fontSize":"var(--wp--custom--font-size--huge)"}}} /-->
+				<!-- wp:site-title {"level":2,"fontSize":"xx-large"} /-->
 				<!-- wp:site-tagline /-->
 			</div>
 			<!-- /wp:group -->
@@ -30,7 +30,7 @@
 				<!-- wp:group {"style":{"spacing":{"padding":{"right":"0","left":"0"}}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group" style="padding-right:0;padding-left:0">
 					<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"medium"} -->
-					<h3 class="wp-block-heading has-medium-font-size" style="font-style:normal;font-weight:700">Stories</h3>
+					<h3 class="wp-block-heading has-medium-font-size" style="font-style:normal;font-weight:700"><?php esc_html_e( 'Stories', 'mosayco' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"fontSize":"medium","layout":{"type":"flex","orientation":"vertical"},"ariaLabel":"<?php esc_attr_e( 'Stories', 'mosayco' ); ?>"} -->
 						<!-- wp:navigation-link {"label":"<?php esc_html_e( 'Blog', 'mosayco' ); ?>","url":"#"} /-->
@@ -43,7 +43,7 @@
 				<!-- wp:group {"style":{"spacing":{"padding":{"right":"0","left":"0"}}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group" style="padding-right:0;padding-left:0">
 					<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"medium"} -->
-					<h3 class="wp-block-heading has-medium-font-size" style="font-style:normal;font-weight:700">Fleurs</h3>
+					<h3 class="wp-block-heading has-medium-font-size" style="font-style:normal;font-weight:700"><?php echo esc_html_x( 'Fleurs', 'Example brand name.', 'mosayco' ); ?></h3>
 					<!-- /wp:heading -->
 					<!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"fontSize":"medium","layout":{"type":"flex","orientation":"vertical"},"ariaLabel":"<?php esc_attr_e( 'Featured', 'mosayco' ); ?>"} -->
 						<!-- wp:navigation-link {"label":"<?php esc_html_e( 'Events', 'mosayco' ); ?>","url":"#"} /-->
@@ -62,15 +62,15 @@
 		<!-- /wp:spacer -->
 		<!-- wp:group {"align":"full","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 		<div class="wp-block-group alignfull">
-			<!-- wp:paragraph { "metadata":{ "bindings":{ "content":{ "source":"mosayco/copyright" } } }, "fontSize":"small" } -->
-			<p class="has-small-font-size"></p>
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><?php esc_html_e( 'Mosayco', 'mosayco' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">
 			<?php
 			printf(
-				/* Translators: Designed with WordPress. %1$s: WordPress link. */
-				esc_html__( 'Designed with %1$s', 'mosayco' ),
+				/* translators: Designed with WordPress. %s: WordPress link. */
+				esc_html__( 'Designed with %s', 'mosayco' ),
 				'<a href="' . esc_url( __( 'https://wordpress.org', 'mosayco' ) ) . '" rel="nofollow">WordPress</a>'
 			);
 			?>

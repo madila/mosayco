@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Annotation",
+	"slug": "text-annotation",
+	"blockTypes": ["core/heading", "core/paragraph"],
+	"styles": {
+		"css": "width: fit-content",
+		"typography": {
+			"fontSize": "var:preset|font-size|small",
+			"lineHeight": "1.5",
+			"letterSpacing": "0.25em",
+			"textTransform": "uppercase"
+		},
+		"border": {
+			"color": "currentColor",
+			"style": "solid",
+			"width": "1px",
+			"radius": "16px"
+		},
+		"spacing": {
+			"padding": {
+				"top": "0.3em",
+				"right": "0.95em",
+				"bottom": "0.3em",
+				"left": "0.95em"
+			}
+		},
+		"elements": {
+			"link": {
+				"typography": {
+					"textDecoration": "none"
+				}
+			}
+		}
+	}
+}

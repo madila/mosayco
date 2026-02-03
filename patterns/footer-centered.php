@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Centered Footer
+ * Title: Centered footer
  * Slug: mosayco/footer-centered
  * Categories: footer
  * Block Types: core/template-part/footer
@@ -29,8 +29,8 @@
 	<p class="has-text-align-center has-small-font-size">
 		<?php
 		printf(
-			/* Translators: Designed with WordPress. %1$s: WordPress link. */
-			esc_html__( 'Designed with %1$s', 'mosayco' ),
+			/* translators: Designed with WordPress. %s: WordPress link. */
+			esc_html__( 'Designed with %s', 'mosayco' ),
 			'<a href="' . esc_url( __( 'https://wordpress.org', 'mosayco' ) ) . '" rel="nofollow">WordPress</a>'
 		);
 		?>

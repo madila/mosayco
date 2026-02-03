@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Hidden Blog Heading
+ * Title: Hidden blog heading
  * Slug: mosayco/hidden-blog-heading
  * Description: Hidden heading for the home page and index template.
  * Inserter: no

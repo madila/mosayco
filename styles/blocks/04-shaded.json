@@ -1,0 +1,17 @@
+{
+	"version": 3,
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"title": "Shaded",
+	"slug": "shaded",
+	"blockTypes": ["core/button"],
+	"styles": {
+		"elements": {
+			"link": {
+				"css": "background-color:green",
+				":hover": {
+
+				}
+			}
+		}
+	}
+}
