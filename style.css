@@ -7,7 +7,7 @@ Description: Mosayco is a theme that connects you to yourself, and others. It en
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 8.1
-Version: 1.0.2
+Version: 1.0.5
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: mosayco
@@ -19,9 +19,16 @@ Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, feature
  * https://github.com/WordPress/gutenberg/issues/42319
  */
 
+html { scroll-behavior: smooth; }
+
 a {
 	text-decoration-thickness: 1px !important;
 	text-underline-offset: .1em;
+}
+
+a:where(:hover,:active,:focus) {
+	outline: 1px solid currentColor;
+	outline-offset: .5rem;
 }
 
 /* Focus styles */
@@ -104,7 +111,7 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
 	:where(.wp-theme-mosayco) header {
 		+ .wp-block-group {
 			width: -webkit-fill-available;
-			max-width: calc(100vw - 60px);
+			max-width: calc(100vw - var(--x-offset));
 		}
 	}
 }
@@ -279,38 +286,6 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
 	filter: invert(1);
 	mix-blend-mode: darken;
 	opacity: 0.7;
-}
-
-.wp-block-navigation__responsive-container.has-modal-open.is-menu-open {
-	position: absolute;
-	left: calc(100% + 1.5rem);
-	width: clamp(200px, 10vw, 80vw);
-	height: clamp(200px, 40vh, 40vh);
-	padding: 3rem 2rem 1rem;
-}
-
-.wp-block-navigation__responsive-container.is-menu-open {
-	overflow: visible;
-}
-
-.wp-block-navigation__responsive-container.has-modal-open.is-menu-open .wp-block-navigation__responsive-container-close {
-	position: absolute;
-	right: calc(100% + 0.75rem);
-	top: -1.5rem;
-	z-index: 110;
-	background-color: transparent;
-	border: 2px solid;
-	padding: .6rem;
-	border-radius: 0.5rem;
-}
-
-.has-modal-open .wp-block-navigation__responsive-container-open {
-	opacity: 0;
-	pointer-events: none;
-}
-
-.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
-	padding-top: 0;
 }
 
 
