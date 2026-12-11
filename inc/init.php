@@ -4,4 +4,5 @@
  */
 
 
-require_once "svg-support.php";
+require "svg-support.php";
+require "masonry-group.php";

@@ -95,7 +95,7 @@ endif;
 add_action('init', 'mosayco_block_stylesheets');
 
 
-require_once get_template_directory() . '/inc/init.php';
+require get_template_directory() . '/inc/init.php';
 
 /**
  * Register custom block styles.

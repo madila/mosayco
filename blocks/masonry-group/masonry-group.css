@@ -1,0 +1,17 @@
+.is-masonry {
+  --masonry-gap: 24px;
+  grid-auto-rows: 1px;
+  row-gap: 0 !important;                 /* gap is added per item in JS instead */
+  column-gap: var(--masonry-gap) !important;
+  align-items: start;                    /* items keep their natural height */
+}
+.is-masonry > * {
+  margin: 0;
+}
+
+@supports (display: grid-lanes) {
+  .is-masonry {
+    display: grid-lanes;
+    grid-auto-rows: auto;
+  }
+}
