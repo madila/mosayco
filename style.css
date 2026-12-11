@@ -7,7 +7,7 @@ Description: Mosayco is a theme that connects you to yourself, and others. It en
 Requires at least: 6.9
 Tested up to: 6.9
 Requires PHP: 8.1
-Version: 1.0.5
+Version: 1.0.6
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: mosayco
@@ -95,6 +95,14 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
 
 
 /* Vertical Layout Page */
+
+header.wp-block-template-part {
+	display: contents;
+	> .is-position-sticky {
+		top: var(--wp-admin--admin-bar--height);
+
+	}
+}
 
 :where(.wp-theme-mosayco) header {
 	z-index: 80 !important;
@@ -447,4 +455,8 @@ html, html.has-modal-open {
 		margin: 0;
 		font-size: var(--wp--preset--font-size--medium);
 	}
+}
+
+:where(.wp-block-jetpack-contact-form.is-style-outlined) fieldset.wp-block-jetpack-options {
+	background-color: transparent;
 }
